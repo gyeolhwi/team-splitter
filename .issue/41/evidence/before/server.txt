@@ -1,0 +1,21 @@
+$ docker compose ps
+bot Up 3 weeks
+web Up 3 weeks
+
+$ curl -sI https://team-splitter.hwiii.com
+HTTP/2 401 
+
+$ grep -rlE "src/web|ALLOWED_IDS|hwiii" (repo)
+package.json
+compose.yml
+tests/web.test.ts
+.env.example
+docs/deploy.md
+src/web/main.ts
+src/web/server.ts
+src/web/main.ts
+src/web/board-store.ts
+src/web/notify.ts
+src/web/html.ts
+src/web/server.ts
+src/web/auth.ts
